@@ -3,7 +3,7 @@
    Palette: sky pastel + cream windows + blue frames + torii red
    ============================================================ */
 
-@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=DotGothic16&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap");
 
 :root {
   --sky-1: #d9efff;
@@ -23,6 +23,7 @@
   --shadow: rgba(22, 48, 92, 0.18);
   --pixel: "Press Start 2P", "Courier New", monospace;
   --pixel-sm: "Silkscreen", "Courier New", monospace;
+  --pixel-text: "DotGothic16", "Silkscreen", "Courier New", monospace;
   --body: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans",
     "Noto Sans JP", sans-serif;
   --radius: 10px;
@@ -45,16 +46,11 @@ body {
   color: var(--ink);
   background-color: var(--sky-2);
   background-image:
-    radial-gradient(circle at 12% 18%, #ffffff 0 3px, transparent 3px),
-    radial-gradient(circle at 15% 18%, #ffffff 0 3px, transparent 3px),
-    radial-gradient(circle at 13.5% 15.5%, #ffffff 0 3px, transparent 3px),
-    radial-gradient(circle at 82% 12%, #ffffff 0 3px, transparent 3px),
-    radial-gradient(circle at 85% 14%, #ffffff 0 3px, transparent 3px),
-    radial-gradient(circle at 83.5% 9%, #ffffff 0 3px, transparent 3px),
-    radial-gradient(circle at 68% 62%, #ffffff 0 3px, transparent 3px),
-    radial-gradient(circle at 71% 64%, #ffffff 0 3px, transparent 3px),
+    linear-gradient(90deg, rgba(38, 70, 127, 0.045) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(38, 70, 127, 0.045) 1px, transparent 1px),
     linear-gradient(180deg, var(--sky-1) 0%, var(--sky-2) 42%, #f4fbff 100%);
-  background-repeat: no-repeat;
+  background-size: 16px 16px, 16px 16px, 100% 100%;
+  background-repeat: repeat, repeat, no-repeat;
   padding: 0 0 0;
   min-height: 100vh;
 }
@@ -234,11 +230,24 @@ a:hover {
 
 .hero__name {
   font-family: var(--pixel);
-  font-size: clamp(18px, 4.6vw, 27px);
+  font-size: clamp(14px, 3.9vw, 26px);
   line-height: 1.5;
   color: var(--navy-deep);
   margin: 0 0 8px;
   text-shadow: 2px 2px 0 #fff, 4px 4px 0 rgba(191, 227, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hero__flag {
+  width: clamp(20px, 5vw, 38px);
+  height: auto;
+  border: 3px solid var(--navy);
+  box-shadow: 0 3px 0 var(--shadow);
+  image-rendering: pixelated;
 }
 
 .hero__handle {
@@ -408,12 +417,13 @@ a:hover {
 }
 
 .spot__name {
-  font-family: var(--pixel-sm);
-  font-size: 17px;
-  font-weight: 700;
+  font-family: var(--pixel-text);
+  font-size: 19px;
+  font-weight: 400;
   color: var(--navy-deep);
   margin: 0;
-  line-height: 1.45;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
 }
 
 .spot__area {
@@ -502,8 +512,8 @@ a:hover {
 }
 
 .gear h3 {
-  font-family: var(--pixel-sm);
-  font-size: 16px;
+  font-family: var(--pixel-text);
+  font-size: 18px;
   margin: 0 0 8px;
   color: var(--navy-deep);
   line-height: 1.4;
@@ -596,9 +606,9 @@ a:hover {
 }
 
 .guide-card h3 {
-  font-family: var(--pixel-sm);
-  font-size: 15px;
-  line-height: 1.45;
+  font-family: var(--pixel-text);
+  font-size: 18px;
+  line-height: 1.4;
   margin: 0 0 8px;
   color: var(--navy-deep);
 }
@@ -705,8 +715,8 @@ a:hover {
 }
 
 .article h3 {
-  font-family: var(--pixel-sm);
-  font-size: 16px;
+  font-family: var(--pixel-text);
+  font-size: 18px;
   color: var(--torii);
   margin: 22px 0 6px;
 }
