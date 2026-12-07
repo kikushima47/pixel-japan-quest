@@ -449,6 +449,14 @@ a:hover {
 .spot__actions {
   grid-column: 2;
   margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.spot__link--pr {
+  background: #fff2f0;
+  border-color: var(--torii);
 }
 
 .spot__link {
@@ -565,6 +573,143 @@ a:hover {
 
 .partner-note b {
   color: #8a5a00;
+}
+
+/* ---------- PR notice / affiliate ---------- */
+
+.pr-notice {
+  margin: 16px 0 0;
+  padding: 10px 14px;
+  background: #fff;
+  border: 2px dashed var(--gold);
+  border-radius: 8px;
+  font-size: 13.5px;
+  color: #6b5a2c;
+}
+
+.pr-notice a {
+  color: #8a5a00;
+  font-weight: 700;
+}
+
+.pr-tag {
+  display: inline-block;
+  font-family: var(--pixel-sm);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  color: #fff;
+  background: var(--torii);
+  border-radius: 3px;
+  padding: 1px 5px;
+  vertical-align: middle;
+}
+
+.gear__cta {
+  display: block;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 2px dashed #d5e3f5;
+  font-family: var(--pixel-sm);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--navy);
+  text-decoration: none;
+}
+
+.gear__cta:hover {
+  color: var(--torii);
+}
+
+/* ---------- ticket shop ---------- */
+
+.shop {
+  margin-top: 18px;
+  background: #fff;
+  border: 3px solid var(--navy);
+  border-radius: 8px;
+  box-shadow: 0 4px 0 var(--shadow);
+  padding: 18px 16px 16px;
+}
+
+.shop__head h3 {
+  font-family: var(--pixel-text);
+  font-size: 19px;
+  color: var(--navy-deep);
+  margin: 0 0 4px;
+}
+
+.shop__head p {
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  color: var(--ink-soft);
+}
+
+.shop__cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.shop__col h4 {
+  font-family: var(--pixel-sm);
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  color: var(--torii);
+  margin: 0 0 8px;
+}
+
+.shop__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.shop__list li {
+  margin-bottom: 8px;
+}
+
+.shop__list li:last-child {
+  margin-bottom: 0;
+}
+
+.shop__list a {
+  display: block;
+  padding: 9px 11px;
+  background: #f4faff;
+  border: 2px solid var(--frame-in);
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--navy-deep);
+  box-shadow: 0 2px 0 var(--shadow);
+}
+
+.shop__list a:hover {
+  background: #fff6df;
+  border-color: var(--gold);
+  color: var(--navy-deep);
+}
+
+.shop__list b {
+  display: block;
+  font-family: var(--pixel-sm);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.shop__list span {
+  display: block;
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin-top: 2px;
+}
+
+.shop__note {
+  margin: 14px 0 0;
+  padding-top: 10px;
+  border-top: 2px dashed #d5e3f5;
+  font-size: 13px;
+  color: var(--ink-soft);
 }
 
 /* ---------- guides ---------- */
@@ -879,6 +1024,7 @@ a:hover {
 
   .gear-grid,
   .guide-grid,
+  .shop__cols,
   .footer__grid {
     grid-template-columns: 1fr;
   }
