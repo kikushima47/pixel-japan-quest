@@ -554,8 +554,8 @@ a:hover {
 .gear__slot {
   display: block;
   margin-top: 10px;
-  font-family: var(--pixel-sm);
-  font-size: 12px;
+  font-family: var(--body);
+  font-size: 13.5px;
   color: #6a7a99;
   border-top: 2px dashed #d5e3f5;
   padding-top: 8px;
@@ -695,6 +695,11 @@ a:hover {
   font-family: var(--pixel-sm);
   font-size: 13px;
   line-height: 1.4;
+}
+
+.shop__list b::after {
+  content: " ↗";
+  color: var(--torii);
 }
 
 .shop__list span {
