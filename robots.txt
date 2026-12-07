@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kikushima47.github.io/pixel-japan-quest/sitemap.xml
