@@ -27,7 +27,7 @@ Live: https://kikushima47.github.io/pixel-japan-quest/
 3. Change `#02`, the spot name, the area and the tip.
 4. Build the Maps link: take the place name and city, replace spaces with `+`:
    `https://www.google.com/maps/search/?api=1&query=PLACE+NAME+CITY`
-5. Paste it above the `spot--soon` placeholder row (or replace that row and add a new placeholder below it).
+5. Paste it at the top of the spot list, just above the previous newest row (the Quest Map is newest first), keeping the `spot--soon` placeholder row last (or replace that row and add a new placeholder below it).
 6. Update `sitemap.xml` only when adding a new page, not for a new row.
 7. Commit and push to `main`; GitHub Pages redeploys in about a minute.
 
