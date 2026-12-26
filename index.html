@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://kikushima47.github.io/pixel-japan-quest/">
 <meta property="og:image" content="https://kikushima47.github.io/pixel-japan-quest/assets/avatar.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/style.css?v=20261226">
+<link rel="stylesheet" href="assets/style.css?v=20261226e">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -92,7 +92,108 @@
     <div class="window">
       <span class="window__label">Menu · Quest Map</span>
       <h2>🗺️ Quest Map</h2>
-      <p class="section-lead">Every spot from our reels, in posting order. Filter by region, tap <b>Read tips</b> to open the full tip, and use the buttons to jump to the reel or Google Maps.</p>
+      <p class="section-lead">Every spot from our reels, in posting order. Tap a pin on the Japan map (or a region button) to filter, tap <b>Read tips</b> to open the full tip, and use the buttons to jump to the reel or Google Maps. Five quests per page.</p>
+
+      <!-- ======= PIXEL JAPAN WORLD MAP (region pins) ======= -->
+      <div class="jp-mapcard">
+        <div class="jp-map" id="jp-map" data-selected="all">
+          <svg class="jp-map__svg" viewBox="0 0 800 460" role="img" aria-label="Pixel-art world map of Japan with clickable region pins for Tokyo, Mt. Fuji and Chubu, Kyoto and Kansai, Hakone and Kamakura, and Miyajima.">
+            <defs>
+              <pattern id="jpSeaDots" width="18" height="18" patternUnits="userSpaceOnUse">
+                <rect x="3" y="3" width="2" height="2" fill="#b3d9f3"/>
+                <rect x="12" y="12" width="2" height="2" fill="#c5e4f8"/>
+              </pattern>
+              <pattern id="jpSeaWaves" width="96" height="64" patternUnits="userSpaceOnUse">
+                <path d="M10 22h6v2h4v-2h8v2h-10v2h-8z" fill="#bfe3ff"/>
+                <path d="M58 50h8v2h4v-2h6v2h-6v2h-8v-2h-4z" fill="#cbe8fb"/>
+              </pattern>
+            </defs>
+
+            <rect class="jp-map__sea" x="0" y="0" width="800" height="460" fill="#d9efff"/>
+            <rect x="0" y="0" width="800" height="460" fill="url(#jpSeaWaves)"/>
+            <rect x="0" y="0" width="800" height="460" fill="url(#jpSeaDots)"/>
+
+            <text class="jp-sea-label" x="206" y="150" text-anchor="middle">SEA OF JAPAN</text>
+            <text class="jp-sea-label" x="690" y="226" text-anchor="middle">PACIFIC OCEAN</text>
+
+            <g class="jp-land" shape-rendering="crispEdges">
+              <path class="jp-land__shadow" d="M528 42h18v6h-18zM528 48h24v6h-24zM534 54h24v6h-24zM534 60h36v6h-36zM534 66h42v6h-42zM528 72h66v6h-66zM630 72h6v6h-6zM528 78h108v6h-108zM492 96h12v6h-12zM522 84h114v18h-114zM492 102h114v6h-114zM612 102h12v6h-12zM486 108h108v6h-108zM504 114h18v6h-18zM540 114h48v6h-48zM474 114h18v12h-18zM552 120h30v6h-30zM570 126h6v6h-6zM480 126h24v12h-24zM492 150h6v6h-6zM510 144h12v12h-12zM486 156h36v6h-36zM480 162h42v6h-42zM480 168h54v12h-54zM474 180h66v6h-66zM480 186h60v18h-60zM474 204h54v12h-54zM468 216h60v6h-60zM462 222h48v6h-48zM456 228h54v6h-54zM444 234h66v12h-66zM432 246h78v6h-78zM420 252h90v6h-90zM384 258h6v6h-6zM402 258h102v6h-102zM378 264h120v6h-120zM372 270h126v6h-126zM366 276h132v6h-132zM330 288h6v6h-6zM360 282h144v12h-144zM264 294h204v6h-204zM480 294h12v6h-12zM252 300h204v6h-204zM468 300h24v6h-24zM246 306h132v6h-132zM390 306h48v6h-48zM444 306h12v6h-12zM474 306h6v6h-6zM234 312h78v6h-78zM324 312h54v6h-54zM396 312h30v6h-30zM444 312h6v6h-6zM228 318h54v6h-54zM342 318h42v6h-42zM330 324h48v6h-48zM264 330h6v6h-6zM288 330h30v6h-30zM336 330h30v6h-30zM192 336h36v6h-36zM264 336h54v6h-54zM336 336h24v6h-24zM186 342h48v6h-48zM252 342h60v6h-60zM342 342h18v6h-18zM174 348h54v6h-54zM300 348h6v6h-6zM174 354h60v6h-60zM252 348h24v12h-24zM180 360h6v6h-6zM198 360h42v6h-42zM258 360h12v6h-12zM198 366h36v6h-36zM198 372h30v6h-30zM192 378h36v6h-36zM186 384h36v6h-36zM186 390h12v12h-12zM204 390h18v12h-18zM192 402h6v6h-6zM204 402h6v6h-6z" transform="translate(4 5)" fill="#a6cfe9"/>
+              <path class="jp-land__rim" d="M522 36h30v6h-30zM522 42h36v6h-36zM522 48h42v6h-42zM522 54h54v6h-54zM528 60h54v6h-54zM522 66h78v6h-78zM624 66h18v6h-18zM522 72h120v6h-120zM486 90h24v6h-24zM516 78h126v18h-126zM486 96h156v6h-156zM480 102h162v6h-162zM468 108h162v6h-162zM468 114h132v6h-132zM468 120h60v6h-60zM534 120h60v6h-60zM468 126h42v6h-42zM546 126h42v6h-42zM474 132h36v6h-36zM564 132h18v6h-18zM474 138h54v6h-54zM486 144h42v6h-42zM480 150h48v6h-48zM474 156h54v6h-54zM474 162h66v12h-66zM468 174h78v18h-78zM474 192h72v6h-72zM468 198h78v12h-78zM462 210h72v6h-72zM456 216h78v6h-78zM450 222h84v6h-84zM438 228h78v12h-78zM426 240h90v6h-90zM414 246h102v6h-102zM378 252h138v6h-138zM372 258h144v6h-144zM366 264h144v6h-144zM360 270h144v6h-144zM324 282h18v6h-18zM354 276h156v12h-156zM258 288h252v6h-252zM246 294h264v6h-264zM240 300h258v6h-258zM228 306h270v6h-270zM222 312h240v6h-240zM468 312h18v6h-18zM222 318h210v6h-210zM438 318h18v6h-18zM222 324h168v6h-168zM186 330h48v6h-48zM258 330h126v6h-126zM180 336h60v6h-60zM330 336h42v6h-42zM246 336h78v12h-78zM330 342h36v6h-36zM168 342h72v12h-72zM246 348h72v6h-72zM336 348h30v6h-30zM294 354h18v6h-18zM168 354h114v12h-114zM174 366h72v6h-72zM252 366h24v6h-24zM186 372h54v6h-54zM180 378h54v12h-54zM180 390h48v18h-48zM186 408h30v6h-30z" fill="#1f2f57"/>
+              <path class="jp-land__base" d="M528 42h18v6h-18zM528 48h24v6h-24zM534 54h24v6h-24zM534 60h36v6h-36zM534 66h42v6h-42zM528 72h66v6h-66zM630 72h6v6h-6zM528 78h108v6h-108zM492 96h12v6h-12zM522 84h114v18h-114zM492 102h114v6h-114zM612 102h12v6h-12zM486 108h108v6h-108zM504 114h18v6h-18zM540 114h48v6h-48zM474 114h18v12h-18zM552 120h30v6h-30zM570 126h6v6h-6zM480 126h24v12h-24zM492 150h6v6h-6zM510 144h12v12h-12zM486 156h36v6h-36zM480 162h42v6h-42zM480 168h54v12h-54zM474 180h66v6h-66zM480 186h60v18h-60zM474 204h54v12h-54zM468 216h60v6h-60zM462 222h48v6h-48zM456 228h54v6h-54zM444 234h66v12h-66zM432 246h78v6h-78zM420 252h90v6h-90zM384 258h6v6h-6zM402 258h102v6h-102zM378 264h120v6h-120zM372 270h126v6h-126zM366 276h132v6h-132zM330 288h6v6h-6zM360 282h144v12h-144zM264 294h204v6h-204zM480 294h12v6h-12zM252 300h204v6h-204zM468 300h24v6h-24zM246 306h132v6h-132zM390 306h48v6h-48zM444 306h12v6h-12zM474 306h6v6h-6zM234 312h78v6h-78zM324 312h54v6h-54zM396 312h30v6h-30zM444 312h6v6h-6zM228 318h54v6h-54zM342 318h42v6h-42zM330 324h48v6h-48zM264 330h6v6h-6zM288 330h30v6h-30zM336 330h30v6h-30zM192 336h36v6h-36zM264 336h54v6h-54zM336 336h24v6h-24zM186 342h48v6h-48zM252 342h60v6h-60zM342 342h18v6h-18zM174 348h54v6h-54zM300 348h6v6h-6zM174 354h60v6h-60zM252 348h24v12h-24zM180 360h6v6h-6zM198 360h42v6h-42zM258 360h12v6h-12zM198 366h36v6h-36zM198 372h30v6h-30zM192 378h36v6h-36zM186 384h36v6h-36zM186 390h12v12h-12zM204 390h18v12h-18zM192 402h6v6h-6zM204 402h6v6h-6z" fill="#a8d78c"/>
+              <path class="jp-land__inner" d="M540 54h6v6h-6zM540 60h12v6h-12zM540 66h24v6h-24zM540 72h30v6h-30zM534 78h54v6h-54zM534 84h96v6h-96zM528 90h102v6h-102zM528 96h72v6h-72zM528 102h60v6h-60zM510 108h6v6h-6zM546 108h36v6h-36zM558 114h18v6h-18zM492 162h24v6h-24zM486 168h30v6h-30zM486 174h42v12h-42zM486 186h48v12h-48zM486 198h36v12h-36zM480 210h42v6h-42zM480 216h24v6h-24zM474 222h30v6h-30zM468 228h36v6h-36zM462 234h42v6h-42zM450 240h54v12h-54zM438 252h60v6h-60zM426 258h66v6h-66zM408 264h84v6h-84zM384 270h108v6h-108zM378 276h114v6h-114zM372 282h120v6h-120zM366 288h96v6h-96zM366 294h84v6h-84zM270 300h102v6h-102zM396 300h36v6h-36zM258 306h48v6h-48zM330 306h42v6h-42zM402 306h18v6h-18zM252 312h24v6h-24zM348 312h24v12h-24zM348 324h12v6h-12zM342 330h12v6h-12zM294 336h12v6h-12zM348 336h6v6h-6zM198 342h24v6h-24zM192 348h30v6h-30zM258 348h12v6h-12zM204 354h18v6h-18zM204 360h24v6h-24zM204 366h18v12h-18zM204 378h12v6h-12zM210 384h6v12h-6z" fill="#c6e8a6"/>
+            </g>
+
+            <g class="jp-island-labels" aria-hidden="true">
+              <text class="jp-island-label" x="560" y="104" text-anchor="middle">HOKKAIDO</text>
+              <text class="jp-island-label" x="478" y="228" text-anchor="middle" transform="rotate(-27 478 224)">HONSHU</text>
+              <text class="jp-island-label" x="289" y="346" text-anchor="middle">SHIKOKU</text>
+              <text class="jp-island-label" x="210" y="359" text-anchor="middle">KYUSHU</text>
+            </g>
+
+            <g class="jp-inset" aria-hidden="true" shape-rendering="crispEdges">
+              <rect x="18" y="322" width="136" height="128" fill="#a6cfe9"/>
+              <rect x="14" y="318" width="136" height="128" fill="#d9efff" stroke="#1f2f57" stroke-width="3"/>
+              <rect x="21" y="325" width="122" height="114" fill="none" stroke="#fffdf4" stroke-width="2"/>
+              <path d="M98 332h12v4h-12zM98 336h16v4h-16zM94 340h20v4h-20zM90 344h24v4h-24zM70 348h44v8h-44zM70 356h40v4h-40zM70 360h36v4h-36zM66 364h36v4h-36zM62 368h36v4h-36zM54 372h32v4h-32zM54 376h28v4h-28zM54 380h24v12h-24zM50 392h24v4h-24zM50 396h20v12h-20zM50 408h16v4h-16z" fill="#1f2f57"/>
+              <path d="M102 336h4v4h-4zM102 340h8v4h-8zM98 344h12v4h-12zM94 348h16v4h-16zM74 352h8v4h-8zM90 352h16v4h-16zM74 356h28v4h-28zM78 360h20v4h-20zM78 364h16v4h-16zM70 368h12v4h-12zM66 372h12v4h-12zM58 376h12v8h-12zM58 384h16v4h-16zM58 388h12v4h-12zM58 392h8v4h-8zM54 396h12v8h-12zM54 404h8v4h-8z" fill="#a8d78c"/>
+              <text class="jp-inset-label" x="82" y="431" text-anchor="middle">OKINAWA</text>
+              <text class="jp-inset-note" x="82" y="441" text-anchor="middle">INSET</text>
+            </g>
+
+            <g class="jp-compass" transform="translate(744 60)" aria-hidden="true" shape-rendering="crispEdges">
+              <rect x="-22" y="-22" width="44" height="44" fill="#fffdf4" stroke="#1f2f57" stroke-width="3"/>
+              <path d="M0 -15 L6 3 L0 -1 L-6 3 Z" fill="#d64541"/>
+              <path d="M0 15 L5 3 L0 6 L-5 3 Z" fill="#9fb4d3"/>
+              <text class="jp-compass-label" x="0" y="19" text-anchor="middle">N</text>
+            </g>
+
+            <g class="jp-spots" aria-hidden="true">
+            <rect class="jp-spot-dot" data-region="tokyo" x="471.4" y="287.8" width="5" height="5"><title>#01 Asakusa</title></rect>
+            <rect class="jp-spot-dot" data-region="kansai" x="350.7" y="306.8" width="5" height="5"><title>#02 Fushimi Inari</title></rect>
+            <rect class="jp-spot-dot" data-region="tokyo" x="468.5" y="289.2" width="5" height="5"><title>#03 Shibuya</title></rect>
+            <rect class="jp-spot-dot" data-region="daytrips" x="448.1" y="299.8" width="5" height="5"><title>#04 Hakone</title></rect>
+            <rect class="jp-spot-dot" data-region="kansai" x="342.5" y="314.4" width="5" height="5"><title>#05 Osaka</title></rect>
+            <rect class="jp-spot-dot" data-region="kansai" x="352.8" y="314.0" width="5" height="5"><title>#06 Nara</title></rect>
+            <rect class="jp-spot-dot" data-region="daytrips" x="464.1" y="297.9" width="5" height="5"><title>#07 Kamakura</title></rect>
+            <rect class="jp-spot-dot" data-region="daytrips" x="247.1" y="324.0" width="5" height="5"><title>#08 Miyajima</title></rect>
+            <rect class="jp-spot-dot" data-region="kansai" x="347.6" y="305.8" width="5" height="5"><title>#09 Arashiyama</title></rect>
+            <rect class="jp-spot-dot" data-region="chubu" x="441.8" y="293.6" width="5" height="5"><title>#10 Mt. Fuji</title></rect>
+            <rect class="jp-spot-dot" data-region="chubu" x="384.7" y="273.9" width="5" height="5"><title>#11 Shirakawa-go</title></rect>
+            <rect class="jp-spot-dot" data-region="tokyo" x="470.6" y="288.2" width="5" height="5"><title>#12 Akihabara</title></rect>
+            <rect class="jp-spot-dot" data-region="chubu" x="377.2" y="266.2" width="5" height="5"><title>#13 Kanazawa</title></rect>
+            <rect class="jp-spot-dot" data-region="kansai" x="318.3" y="310.1" width="5" height="5"><title>#14 Himeji</title></rect>
+            </g>
+
+            <g class="jp-leaders" aria-hidden="true">
+            <rect class="jp-lead-dot" data-lead-dot="tokyo" data-region="tokyo" x="469.7" y="288.4" width="6" height="6"/>
+            <rect class="jp-lead-dot" data-lead-dot="chubu" data-region="chubu" x="441.3" y="293.1" width="6" height="6"/>
+            <rect class="jp-lead-dot" data-lead-dot="kansai" data-region="kansai" x="349.0" y="306.0" width="6" height="6"/>
+            <rect class="jp-lead-dot" data-lead-dot="hakone" data-region="daytrips" x="455.6" y="298.4" width="6" height="6"/>
+            <rect class="jp-lead-dot" data-lead-dot="miyajima" data-region="daytrips" x="246.6" y="323.5" width="6" height="6"/>
+            <line class="jp-leader" data-leader="tokyo" data-region="tokyo" x1="0" y1="0" x2="0" y2="0"/>
+            <line class="jp-leader" data-leader="chubu" data-region="chubu" x1="0" y1="0" x2="0" y2="0"/>
+            <line class="jp-leader" data-leader="kansai" data-region="kansai" x1="0" y1="0" x2="0" y2="0"/>
+            <line class="jp-leader" data-leader="hakone" data-region="daytrips" x1="0" y1="0" x2="0" y2="0"/>
+            <line class="jp-leader" data-leader="miyajima" data-region="daytrips" x1="0" y1="0" x2="0" y2="0"/>
+            </g>
+          </svg>
+
+          <div class="jp-map__bubble" aria-live="polite">
+            <span class="jp-map__bubble-tag">SELECTED</span>
+            <span class="jp-map__bubble-text" id="map-selected">ALL · 14 QUESTS</span>
+          </div>
+
+          <button type="button" class="map-pin" data-pin="tokyo" data-region="tokyo" data-ax="472.7" data-ay="291.4" aria-pressed="false" aria-label="Filter Quest Map by Tokyo (3 quests)"><span class="map-pin__badge" aria-hidden="true">3</span><span class="map-pin__label">TOKYO</span></button>
+          <button type="button" class="map-pin" data-pin="chubu" data-region="chubu" data-ax="444.3" data-ay="296.1" aria-pressed="false" aria-label="Filter Quest Map by Mt. Fuji &amp; Chubu (3 quests)"><span class="map-pin__badge" aria-hidden="true">3</span><span class="map-pin__label">MT. FUJI &amp; CHUBU</span></button>
+          <button type="button" class="map-pin" data-pin="kansai" data-region="kansai" data-ax="352.0" data-ay="309.0" aria-pressed="false" aria-label="Filter Quest Map by Kyoto &amp; Kansai (5 quests)"><span class="map-pin__badge" aria-hidden="true">5</span><span class="map-pin__label">KYOTO &amp; KANSAI</span></button>
+          <button type="button" class="map-pin" data-pin="hakone" data-region="daytrips" data-ax="458.6" data-ay="301.4" aria-pressed="false" aria-label="Filter Quest Map by Hakone and Kamakura (2 quests)"><span class="map-pin__badge" aria-hidden="true">2</span><span class="map-pin__label">HAKONE · KAMAKURA</span></button>
+          <button type="button" class="map-pin" data-pin="miyajima" data-region="daytrips" data-ax="249.6" data-ay="326.5" aria-pressed="false" aria-label="Filter Quest Map by Miyajima (1 quest)"><span class="map-pin__badge" aria-hidden="true">1</span><span class="map-pin__label">MIYAJIMA</span></button>
+        </div>
+        <div class="jp-map__foot">
+          <span class="jp-map__foot-hint">Tap a pin to filter · tap the sea to show all 14</span>
+          <button type="button" class="jp-map__all" id="map-show-all">⌂ Show all 14</button>
+        </div>
+      </div>
 
       <div class="spot-filter" role="group" aria-label="Filter quests by region">
         <button type="button" class="spot-pill is-active" data-filter="all" aria-pressed="true">All <span class="spot-pill__count">14</span></button>
@@ -122,6 +223,8 @@
              (JS refreshes them automatically when running).
              Short buttons: IG / TikTok / YT / Map carry the full text in
              aria-label; keep the PR link's visible title + PR tag and rel.
+             Pagination (5 per page) and region counts are automatic: JS counts
+             the .spot articles, so a new row needs no page edits.
         <article class="spot" data-region="tokyo">
           <span class="spot__no">#15</span>
           <div class="spot__body">
@@ -457,6 +560,12 @@
 
       </div>
 
+      <nav class="spot-pager" id="spot-pager" aria-label="Quest list pages" hidden>
+        <button type="button" class="spot-pager__btn" id="spot-prev" aria-label="Previous page">◀ PREV</button>
+        <span class="spot-pager__pages" id="spot-pages"></span>
+        <button type="button" class="spot-pager__btn" id="spot-next" aria-label="Next page">NEXT ▶</button>
+      </nav>
+
       <p class="map-note">Spots are added one row per reel, so this list grows with the account. Map links open Google Maps — no tracking on our side.</p>
     </div>
   </section>
@@ -637,44 +746,142 @@
   if (!list) return;
   var spots = Array.prototype.slice.call(list.querySelectorAll('.spot'));
   var pills = Array.prototype.slice.call(document.querySelectorAll('.spot-pill'));
+  var map = document.getElementById('jp-map');
+  var pins = map ? Array.prototype.slice.call(map.querySelectorAll('.map-pin')) : [];
+  var mapSvg = map ? map.querySelector('.jp-map__svg') : null;
+  var leaders = map ? map.querySelector('.jp-leaders') : null;
+  var mapSelected = document.getElementById('map-selected');
+  var mapShowAll = document.getElementById('map-show-all');
+  var mapHighlights = map ? Array.prototype.slice.call(map.querySelectorAll('.jp-leader, .jp-lead-dot, .jp-spot-dot')) : [];
   var countEl = document.getElementById('spot-count');
   var expandBtn = document.getElementById('expand-all');
   var collapseBtn = document.getElementById('collapse-all');
+  var pager = document.getElementById('spot-pager');
+  var pagesEl = document.getElementById('spot-pages');
+  var prevBtn = document.getElementById('spot-prev');
+  var nextBtn = document.getElementById('spot-next');
+  var PAGE_SIZE = 5;
+  var REGION_LABELS = {
+    all: 'ALL',
+    tokyo: 'TOKYO',
+    kansai: 'KYOTO & KANSAI',
+    chubu: 'MT. FUJI & CHUBU',
+    daytrips: 'DAY TRIPS & WEST'
+  };
+  var state = { region: 'all', page: 1, pages: 1 };
 
   function questSpots() {
     return spots.filter(function (s) { return s.hasAttribute('data-region'); });
   }
 
-  function refreshCounts() {
+  function matches(spot, region) {
+    return region === 'all' || spot.getAttribute('data-region') === region;
+  }
+
+  function regionCount(region) {
     var quests = questSpots();
+    if (region === 'all') return quests.length;
+    return quests.filter(function (s) {
+      return s.getAttribute('data-region') === region;
+    }).length;
+  }
+
+  function refreshCounts() {
     pills.forEach(function (pill) {
-      var region = pill.getAttribute('data-filter');
-      var n = region === 'all' ? quests.length : quests.filter(function (s) {
-        return s.getAttribute('data-region') === region;
-      }).length;
       var badge = pill.querySelector('.spot-pill__count');
-      if (badge) badge.textContent = n;
+      if (badge) badge.textContent = regionCount(pill.getAttribute('data-filter'));
     });
   }
 
-  function applyFilter(region) {
-    var shown = 0;
-    spots.forEach(function (spot) {
-      var match = region === 'all' || spot.getAttribute('data-region') === region;
-      spot.hidden = !match;
-      if (match) shown++;
+  function updateMapHud(region) {
+    var n = regionCount(region);
+    var label = REGION_LABELS[region] || region.toUpperCase();
+    if (mapSelected) mapSelected.textContent = label + ' · ' + n + (n === 1 ? ' QUEST' : ' QUESTS');
+    if (map) map.setAttribute('data-selected', region);
+    pins.forEach(function (pin) {
+      var on = pin.getAttribute('data-region') === region;
+      pin.classList.toggle('is-active', on);
+      pin.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
+    mapHighlights.forEach(function (el) {
+      el.classList.toggle('is-active', el.getAttribute('data-region') === region);
+    });
+  }
+
+  function render() {
+    var region = state.region;
+    var matched = spots.filter(function (spot) { return matches(spot, region); });
+    var totalQuests = questSpots().length;
+    state.pages = Math.max(1, Math.ceil(matched.length / PAGE_SIZE));
+    if (state.page > state.pages) state.page = state.pages;
+    if (state.page < 1) state.page = 1;
+
+    var idx = 0;
+    spots.forEach(function (spot) {
+      if (!matches(spot, region)) {
+        spot.hidden = true;
+        spot.classList.remove('is-page-hidden');
+        return;
+      }
+      var pageOfSpot = Math.floor(idx / PAGE_SIZE) + 1;
+      spot.hidden = false;
+      spot.classList.toggle('is-page-hidden', pageOfSpot !== state.page);
+      idx++;
+    });
+
+    var questsBefore = 0;
+    var questsOnPage = 0;
+    matched.forEach(function (spot, i) {
+      if (!spot.hasAttribute('data-region')) return;
+      var pageOfSpot = Math.floor(i / PAGE_SIZE) + 1;
+      if (pageOfSpot < state.page) questsBefore++;
+      else if (pageOfSpot === state.page) questsOnPage++;
+    });
+
+    if (countEl) {
+      if (state.pages > 1) {
+        countEl.textContent = 'Showing ' + (questsBefore + 1) + '–' + (questsBefore + questsOnPage) +
+          ' of ' + totalQuests + ' quests (Page ' + state.page + '/' + state.pages + ')';
+      } else {
+        var shownQuests = matched.filter(function (s) { return s.hasAttribute('data-region'); }).length;
+        countEl.textContent = region === 'all'
+          ? 'Showing all ' + totalQuests + ' quests'
+          : 'Showing ' + shownQuests + ' of ' + totalQuests + ' quests';
+      }
+    }
+
+    if (pager) {
+      pager.hidden = state.pages <= 1;
+      if (state.pages > 1) {
+        if (pagesEl) {
+          pagesEl.innerHTML = '';
+          for (var p = 1; p <= state.pages; p++) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'spot-pager__page' + (p === state.page ? ' is-current' : '');
+            b.textContent = String(p);
+            b.setAttribute('data-page', String(p));
+            if (p === state.page) b.setAttribute('aria-current', 'page');
+            b.setAttribute('aria-label', 'Page ' + p + ' of ' + state.pages);
+            pagesEl.appendChild(b);
+          }
+        }
+        if (prevBtn) prevBtn.disabled = state.page <= 1;
+        if (nextBtn) nextBtn.disabled = state.page >= state.pages;
+      }
+    }
+  }
+
+  function applyFilter(region) {
+    state.region = region;
+    state.page = 1;
     pills.forEach(function (pill) {
       var on = pill.getAttribute('data-filter') === region;
       pill.classList.toggle('is-active', on);
       pill.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
-    if (countEl) {
-      var total = questSpots().length;
-      countEl.textContent = region === 'all'
-        ? 'Showing all ' + total + ' quests'
-        : 'Showing ' + shown + ' of ' + total + ' quests';
-    }
+    updateMapHud(region);
+    render();
   }
 
   pills.forEach(function (pill) {
@@ -683,9 +890,46 @@
     });
   });
 
+  pins.forEach(function (pin) {
+    pin.addEventListener('click', function () {
+      applyFilter(pin.getAttribute('data-region'));
+    });
+  });
+
+  if (mapSvg) {
+    mapSvg.addEventListener('click', function () {
+      if (state.region !== 'all') applyFilter('all');
+    });
+  }
+  if (mapShowAll) {
+    mapShowAll.addEventListener('click', function () { applyFilter('all'); });
+  }
+
+  function scrollToQuests() {
+    var target = document.querySelector('.spot-toolbar') || list;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  function goToPage(page) {
+    var target = Math.max(1, Math.min(state.pages, page));
+    if (target === state.page) return;
+    state.page = target;
+    render();
+    scrollToQuests();
+  }
+
+  if (prevBtn) prevBtn.addEventListener('click', function () { goToPage(state.page - 1); });
+  if (nextBtn) nextBtn.addEventListener('click', function () { goToPage(state.page + 1); });
+  if (pagesEl) pagesEl.addEventListener('click', function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest('.spot-pager__page') : null;
+    if (!btn) return;
+    goToPage(parseInt(btn.getAttribute('data-page'), 10));
+  });
+
   function setOpen(open) {
     spots.forEach(function (spot) {
-      if (spot.hidden) return;
+      if (spot.hidden || spot.classList.contains('is-page-hidden')) return;
       var details = spot.querySelector('.spot__details');
       if (details) details.open = open;
     });
@@ -693,8 +937,38 @@
   if (expandBtn) expandBtn.addEventListener('click', function () { setOpen(true); });
   if (collapseBtn) collapseBtn.addEventListener('click', function () { setOpen(false); });
 
+  function layoutLeaders() {
+    if (!mapSvg || !leaders || !pins.length) return;
+    var box = mapSvg.getBoundingClientRect();
+    if (!box.width || !box.height) return;
+    var scale = box.width / 800;
+    pins.forEach(function (pin) {
+      var id = pin.getAttribute('data-pin');
+      var line = leaders.querySelector('[data-leader="' + id + '"]');
+      if (!line) return;
+      var ax = parseFloat(pin.getAttribute('data-ax'));
+      var ay = parseFloat(pin.getAttribute('data-ay'));
+      var r = pin.getBoundingClientRect();
+      var left = r.left - box.left;
+      var top = r.top - box.top;
+      var ex = Math.max(left, Math.min(left + r.width, ax * scale));
+      var ey = Math.max(top, Math.min(top + r.height, ay * scale));
+      line.setAttribute('x1', ax.toFixed(1));
+      line.setAttribute('y1', ay.toFixed(1));
+      line.setAttribute('x2', (ex / scale).toFixed(1));
+      line.setAttribute('y2', (ey / scale).toFixed(1));
+    });
+  }
+
+  window.addEventListener('resize', layoutLeaders);
+  window.addEventListener('load', layoutLeaders);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(layoutLeaders).catch(function () {});
+  }
+
   refreshCounts();
   applyFilter('all');
+  layoutLeaders();
 })();
 </script>
 </body>
