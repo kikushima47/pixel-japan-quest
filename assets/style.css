@@ -1592,6 +1592,7 @@ a:hover {
     gap: 3px;
     padding: 2px 4px 2px 2px;
     border-width: 2px;
+    min-height: 24px;
   }
 
   .map-pin__badge {
@@ -1603,7 +1604,7 @@ a:hover {
 
   .map-pin[data-pin="chubu"]    { left: auto; right: 2%; --y: 2.2%; }
   .map-pin[data-pin="tokyo"]    { left: auto; right: 2%; --y: 18.3%; }
-  .map-pin[data-pin="hakone"]   { left: auto; right: 2%; --y: 71%; }
+  .map-pin[data-pin="hakone"]   { left: auto; right: 2%; --y: 69%; }
   .map-pin[data-pin="kansai"]   { --x: 30.9%; --y: 84%; }
   .map-pin[data-pin="miyajima"] { --x: 0.6%; --y: 55%; }
 
@@ -1745,6 +1746,44 @@ a:hover {
     min-width: 32px;
     border-width: 2px;
     box-shadow: 0 2px 0 var(--navy-deep);
+  }
+}
+
+@media (max-width: 360px) {
+  .map-pin {
+    font-size: 7px;
+    gap: 2px;
+    padding: 1px 3px 1px 1px;
+    min-height: 21px;
+  }
+
+  .map-pin__badge {
+    min-width: 10px;
+    height: 10px;
+    font-size: 7px;
+  }
+
+  .map-pin[data-pin="chubu"]    { left: auto; right: 2%; --y: 2%; }
+  .map-pin[data-pin="tokyo"]    { left: auto; right: 2%; --y: 18%; }
+  .map-pin[data-pin="hakone"]   { left: auto; right: 2%; --y: 68%; }
+  .map-pin[data-pin="kansai"]   { --x: 30%; --y: 83.5%; }
+  .map-pin[data-pin="miyajima"] { --x: 0.6%; --y: 52%; }
+
+  .jp-map__bubble {
+    font-size: 7.5px;
+    max-width: 50%;
+  }
+
+  .jp-map__bubble-tag {
+    font-size: 7px;
+  }
+
+  .jp-map__foot {
+    justify-content: flex-end;
+  }
+
+  .jp-map__foot-hint {
+    display: none;
   }
 }
 
