@@ -2,6 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PZN9KW6ZF2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PZN9KW6ZF2');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pixel Japan Quest — Japan travel spots in 16-bit RPG style</title>
 <meta name="description" content="Pixel Japan Quest (@pixel_japan_quest) maps real Japan travel spots — Asakusa, Fushimi Inari, Shibuya Crossing, Hakone and Owakudani, Dotonbori in Osaka, Nara Park's deer and Todai-ji's Great Buddha, Kamakura's Great Buddha and the Enoden, Miyajima's floating torii at Itsukushima Shrine, Arashiyama's bamboo grove and the Sagano Torokko, Mt. Fuji with Chureito Pagoda at Arakurayama Sengen Park, Shirakawa-go's snowy gassho-zukuri village, Akihabara's electric town and car-free Sunday street, Kanazawa's Kenroku-en garden with its winter snow ropes and free early entry, Himeji Castle in Hyogo with its 2,500 yen entry, free under-18s and no-shoe climb, shrines, local food and hidden corners — in Game Boy Advance RPG style. Spot map links, first-trip prep checklist and short mini guides.">
@@ -969,6 +977,29 @@
   refreshCounts();
   applyFilter('all');
   layoutLeaders();
+})();
+</script>
+<!-- PR link click tracking (GA4: pr_link_click) -->
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var link = e.target && e.target.closest ? e.target.closest('a.spot__link--pr') : null;
+    if (!link || typeof window.gtag !== 'function') return;
+    var card = link.closest('.spot');
+    var noEl = card ? card.querySelector('.spot__no') : null;
+    var nameEl = card ? card.querySelector('.spot__name') : null;
+    var spot = ((noEl ? noEl.textContent : '') + ' ' + (nameEl ? nameEl.textContent : '')).replace(/\s+/g, ' ').trim().slice(0, 100);
+    var url = link.getAttribute('href') || '';
+    var host = '';
+    try { host = new URL(url, location.href).hostname.toLowerCase(); } catch (err) {}
+    var provider = host.indexOf('klook.com') !== -1 ? 'klook'
+      : host.indexOf('getyourguide.com') !== -1 ? 'getyourguide' : 'other';
+    window.gtag('event', 'pr_link_click', {
+      spot: spot,
+      provider: provider,
+      link_url: url
+    });
+  }, true);
 })();
 </script>
 </body>
