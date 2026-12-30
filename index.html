@@ -12,7 +12,7 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pixel Japan Quest — Japan travel spots in 16-bit RPG style</title>
-<meta name="description" content="Pixel Japan Quest (@pixel_japan_quest) maps real Japan travel spots — Asakusa, Fushimi Inari, Shibuya Crossing, Hakone and Owakudani, Dotonbori in Osaka, Nara Park's deer and Todai-ji's Great Buddha, Kamakura's Great Buddha and the Enoden, Miyajima's floating torii at Itsukushima Shrine, Arashiyama's bamboo grove and the Sagano Torokko, Mt. Fuji with Chureito Pagoda at Arakurayama Sengen Park, Shirakawa-go's snowy gassho-zukuri village, Akihabara's electric town and car-free Sunday street, Kanazawa's Kenroku-en garden with its winter snow ropes and free early entry, Himeji Castle in Hyogo with its 2,500 yen entry, free under-18s and no-shoe climb, Otaru Canal in Hokkaido with its blue-hour gas lamps and 63 lamps' winter glow, shrines, local food and hidden corners — in Game Boy Advance RPG style. Spot map links, first-trip prep checklist and short mini guides.">
+<meta name="description" content="Pixel Japan Quest (@pixel_japan_quest) maps real Japan travel spots — Asakusa, Fushimi Inari, Shibuya Crossing, Hakone and Owakudani, Dotonbori in Osaka, Nara Park's deer and Todai-ji's Great Buddha, Kamakura's Great Buddha and the Enoden, Miyajima's floating torii at Itsukushima Shrine, Arashiyama's bamboo grove and the Sagano Torokko, Mt. Fuji with Chureito Pagoda at Arakurayama Sengen Park, Shirakawa-go's snowy gassho-zukuri village, Akihabara's electric town and car-free Sunday street, Kanazawa's Kenroku-en garden with its winter snow ropes and free early entry, Himeji Castle in Hyogo with its 2,500 yen entry, free under-18s and no-shoe climb, Otaru Canal in Hokkaido with its blue-hour gas lamps and 63 lamps' winter glow, Nikko Toshogu in Tochigi with its vermilion Shinkyo Bridge and black-and-gold Yomeimon Gate, shrines, local food and hidden corners — in Game Boy Advance RPG style. Spot map links, first-trip prep checklist and short mini guides.">
 <link rel="canonical" href="https://kikushima47.github.io/pixel-japan-quest/">
 <meta name="theme-color" content="#d9efff">
 <link rel="icon" type="image/png" href="assets/avatar.png">
@@ -105,7 +105,7 @@
       <!-- ======= PIXEL JAPAN WORLD MAP (region pins) ======= -->
       <div class="jp-mapcard">
         <div class="jp-map" id="jp-map" data-selected="all">
-          <svg class="jp-map__svg" viewBox="0 0 800 460" role="img" aria-label="Pixel-art world map of Japan with clickable region pins for Hokkaido, Tokyo, Mt. Fuji and Chubu, Kyoto and Kansai, Hakone and Kamakura, and Miyajima.">
+          <svg class="jp-map__svg" viewBox="0 0 800 460" role="img" aria-label="Pixel-art world map of Japan with clickable region pins for Hokkaido, Tokyo, Mt. Fuji and Chubu, Kyoto and Kansai, Hakone, Kamakura and Nikko, and Miyajima.">
             <defs>
               <pattern id="jpSeaDots" width="18" height="18" patternUnits="userSpaceOnUse">
                 <rect x="3" y="3" width="2" height="2" fill="#b3d9f3"/>
@@ -171,6 +171,7 @@
             <rect class="jp-spot-dot" data-region="chubu" x="377.2" y="266.2" width="5" height="5"><title>#13 Kanazawa</title></rect>
             <rect class="jp-spot-dot" data-region="kansai" x="318.3" y="310.1" width="5" height="5"><title>#14 Himeji</title></rect>
             <rect class="jp-spot-dot" data-region="hokkaido" x="527" y="88" width="5" height="5"><title>#15 Otaru Canal</title></rect>
+            <rect class="jp-spot-dot" data-region="daytrips" x="465" y="260" width="5" height="5"><title>#16 Nikko Toshogu</title></rect>
             </g>
 
             <g class="jp-leaders" aria-hidden="true">
@@ -191,33 +192,33 @@
 
           <div class="jp-map__bubble" aria-live="polite">
             <span class="jp-map__bubble-tag">SELECTED</span>
-            <span class="jp-map__bubble-text" id="map-selected">ALL · 15 QUESTS</span>
+            <span class="jp-map__bubble-text" id="map-selected">ALL · 16 QUESTS</span>
           </div>
 
           <button type="button" class="map-pin" data-pin="tokyo" data-region="tokyo" data-ax="472.7" data-ay="291.4" aria-pressed="false" aria-label="Filter Quest Map by Tokyo (3 quests)"><span class="map-pin__badge" aria-hidden="true">3</span><span class="map-pin__label">TOKYO</span></button>
           <button type="button" class="map-pin" data-pin="chubu" data-region="chubu" data-ax="444.3" data-ay="296.1" aria-pressed="false" aria-label="Filter Quest Map by Mt. Fuji &amp; Chubu (3 quests)"><span class="map-pin__badge" aria-hidden="true">3</span><span class="map-pin__label">MT. FUJI &amp; CHUBU</span></button>
           <button type="button" class="map-pin" data-pin="kansai" data-region="kansai" data-ax="352.0" data-ay="309.0" aria-pressed="false" aria-label="Filter Quest Map by Kyoto &amp; Kansai (5 quests)"><span class="map-pin__badge" aria-hidden="true">5</span><span class="map-pin__label">KYOTO &amp; KANSAI</span></button>
-          <button type="button" class="map-pin" data-pin="hakone" data-region="daytrips" data-ax="458.6" data-ay="301.4" aria-pressed="false" aria-label="Filter Quest Map by Hakone and Kamakura (2 quests)"><span class="map-pin__badge" aria-hidden="true">2</span><span class="map-pin__label">HAKONE · KAMAKURA</span></button>
+          <button type="button" class="map-pin" data-pin="hakone" data-region="daytrips" data-ax="458.6" data-ay="301.4" aria-pressed="false" aria-label="Filter Quest Map by Hakone, Kamakura and Nikko (3 quests)"><span class="map-pin__badge" aria-hidden="true">3</span><span class="map-pin__label">HAKONE · KAMAKURA · NIKKO</span></button>
           <button type="button" class="map-pin" data-pin="miyajima" data-region="daytrips" data-ax="249.6" data-ay="326.5" aria-pressed="false" aria-label="Filter Quest Map by Miyajima (1 quest)"><span class="map-pin__badge" aria-hidden="true">1</span><span class="map-pin__label">MIYAJIMA</span></button>
           <button type="button" class="map-pin" data-pin="hokkaido" data-region="hokkaido" data-ax="529.5" data-ay="90.5" aria-pressed="false" aria-label="Filter Quest Map by Hokkaido (1 quest)"><span class="map-pin__badge" aria-hidden="true">1</span><span class="map-pin__label">HOKKAIDO</span></button>
         </div>
         <div class="jp-map__foot">
-          <span class="jp-map__foot-hint">Tap a pin to filter · tap the sea to show all 15</span>
-          <button type="button" class="jp-map__all" id="map-show-all">⌂ Show all 15</button>
+          <span class="jp-map__foot-hint">Tap a pin to filter · tap the sea to show all 16</span>
+          <button type="button" class="jp-map__all" id="map-show-all">⌂ Show all 16</button>
         </div>
       </div>
 
       <div class="spot-filter" role="group" aria-label="Filter quests by region">
-        <button type="button" class="spot-pill is-active" data-filter="all" aria-pressed="true">All <span class="spot-pill__count">15</span></button>
+        <button type="button" class="spot-pill is-active" data-filter="all" aria-pressed="true">All <span class="spot-pill__count">16</span></button>
         <button type="button" class="spot-pill" data-filter="tokyo" aria-pressed="false">Tokyo <span class="spot-pill__count">3</span></button>
         <button type="button" class="spot-pill" data-filter="kansai" aria-pressed="false">Kyoto &amp; Kansai <span class="spot-pill__count">5</span></button>
         <button type="button" class="spot-pill" data-filter="chubu" aria-pressed="false">Mt. Fuji &amp; Chubu <span class="spot-pill__count">3</span></button>
-        <button type="button" class="spot-pill" data-filter="daytrips" aria-pressed="false">Day Trips &amp; West <span class="spot-pill__count">3</span></button>
+        <button type="button" class="spot-pill" data-filter="daytrips" aria-pressed="false">Day Trips &amp; West <span class="spot-pill__count">4</span></button>
         <button type="button" class="spot-pill" data-filter="hokkaido" aria-pressed="false">Hokkaido <span class="spot-pill__count">1</span></button>
       </div>
 
       <div class="spot-toolbar">
-        <span class="spot-count" id="spot-count" aria-live="polite">Showing all 15 quests</span>
+        <span class="spot-count" id="spot-count" aria-live="polite">Showing all 16 quests</span>
         <div class="spot-toolbar__btns">
           <button type="button" class="spot-mini" id="expand-all">Expand all</button>
           <button type="button" class="spot-mini" id="collapse-all">Collapse all</button>
@@ -259,6 +260,27 @@
           </div>
         </article>
         ===== END TEMPLATE ===== -->
+
+        <article class="spot" data-region="daytrips">
+          <span class="spot__no">#16</span>
+          <div class="spot__body">
+            <div class="spot__head">
+              <h3 class="spot__name">Nikko Toshogu: Yomeimon Gate &amp; Shinkyo Bridge</h3>
+              <p class="spot__area">Nikko, Tochigi</p>
+              <details class="spot__details">
+                <summary><span class="spot__details-arrow" aria-hidden="true">▸</span> Read tips</summary>
+                <p class="spot__tip"><b>Tip:</b> Nikko Toshogu is the highlight of the UNESCO World Heritage site "Shrines and Temples of Nikko" (1999) — 55 buildings, including eight National Treasures such as Yomeimon Gate, rebuilt in 1636 for Tokugawa Ieyasu, the first shogun. Walk: start at the vermilion Shinkyo Bridge, follow the cedar-lined stone approach past a stone torii and climb to the black-and-gold Yomeimon Gate. Hours &amp; tickets: 1 November–31 March the shrine is open 9:00–16:00, with reception closing 30 minutes earlier (15:30); shrine-only ticket ¥1,600 for adults and high school students, ¥550 for elementary and junior high students, shrine + Treasure Museum ¥2,400 / ¥870. It covers the area beyond Omotemon Gate: Yomeimon, the Haiden, Ishi-no-ma, the East Corridor (Sleeping Cat), Okumiya and Honjido. Shinkyo Bridge: the vermilion bridge at the mountain entrance is 28 m long and nearly 8 m wide, open 9:30–15:30 November–March; crossing ticket ¥300 adults, ¥200 high school students, ¥100 children (cash only). By bus: about 7 minutes from Tobu-Nikko Station to the Shinkyo stop, or 10 minutes to Omotesando plus a 5-minute walk. Getting there: Tobu's limited express SPACIA X runs from Asakusa to Tobu-Nikko in about 1 hour 50 minutes (e.g. 7:50 → 9:39); standard seat in regular season is ¥1,400 fare + ¥1,940 express surcharge = ¥3,340 one way (the surcharge is ±¥200 in busy/off seasons). Good to know: shoes come off at the Main Shrine (Haiden) and at Honjido, and photography is not allowed inside the Main Shrine; Okumiya is up 207 stone steps, and from 14 December 2026 to late January 2027 (planned) the boardwalk around the Okumiya tomb and the Kano-sugi cedar is partly closed for work. The Three Wise Monkeys at the Sacred Stable and the Sleeping Cat in the East Corridor are small — look up. Crowds build fast after opening, so come early for Yomeimon.</p>
+              </details>
+            </div>
+            <div class="spot__actions">
+              <a class="spot__link" href="https://www.instagram.com/reel/DhkneaqhEgx/" target="_blank" rel="noopener" aria-label="Watch Quest #16 on Instagram">IG ↗</a>
+              <a class="spot__link" href="https://www.tiktok.com/@pixel.japan.quest/video/7725070208003558676" target="_blank" rel="noopener" aria-label="Watch Quest #16 on TikTok">TikTok ↗</a>
+              <a class="spot__link" href="https://www.youtube.com/shorts/ijnQgoJJBas" target="_blank" rel="noopener" aria-label="Watch Quest #16 on YouTube">YT ↗</a>
+              <a class="spot__link" href="https://www.google.com/maps/search/?api=1&amp;query=Nikko+Toshogu+Shrine+Nikko+Tochigi" target="_blank" rel="noopener" aria-label="Open in Google Maps: Nikko Toshogu: Yomeimon Gate &amp; Shinkyo Bridge">Map ↗</a>
+              <a class="spot__link spot__link--pr" href="https://www.klook.com/en-US/activity/259806-nikko-toshogu-shrine-and-shinkyo-bridge-3-hour-private-tour/?aid=147013" target="_blank" rel="sponsored noopener noreferrer">⛩️ Nikko Toshogu &amp; Shinkyo Bridge 3-hour tour <span class="pr-tag">PR</span> ↗</a>
+            </div>
+          </div>
+        </article>
 
         <article class="spot" data-region="hokkaido">
           <span class="spot__no">#15</span>
@@ -576,11 +598,11 @@
         </article>
 
         <article class="spot spot--soon">
-          <span class="spot__no">#16</span>
+          <span class="spot__no">#17</span>
           <div class="spot__body">
             <div class="spot__head">
               <h3 class="spot__name">Next quest loading…</h3>
-              <p class="spot__area">Nikko · Kinkaku-ji · Kusatsu Onsen — in the queue</p>
+              <p class="spot__area">Kinkaku-ji · Kusatsu Onsen · Fukuoka — in the queue</p>
               <details class="spot__details">
                 <summary><span class="spot__details-arrow" aria-hidden="true">▸</span> Read tips</summary>
                 <p class="spot__tip"><b>Tip:</b> Follow <a href="https://www.instagram.com/pixel_japan_quest/" target="_blank" rel="noopener">@pixel_japan_quest</a> and the new row appears here with its map link the same week it posts.</p>
