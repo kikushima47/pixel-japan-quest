@@ -1,7 +1,7 @@
 # Pixel Japan Quest — link hub
 
 English RPG-style link hub and mini travel guide for the Instagram account
-[@pixel_japan_quest](https://www.instagram.com/pixel_japan_quest/).
+[@pixeljapanquest](https://www.instagram.com/pixeljapanquest/).
 Built as a static site for GitHub Pages (no build step).
 
 Live: https://kikushima47.github.io/pixel-japan-quest/
