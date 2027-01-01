@@ -1612,7 +1612,7 @@ a:hover {
 .map-pin[data-pin="tokyo"]    { --x: 64.6%; --y: 52.1%; }
 .map-pin[data-pin="chubu"]    { --x: 28.7%; --y: 39.6%; }
 .map-pin[data-pin="kansai"]   { --x: 43.1%; --y: 86.5%; }
-.map-pin[data-pin="hakone"]   { --x: 62.2%; --y: 68.8%; }
+.map-pin[data-pin="hakone"]   { --x: 57.5%; --y: 68.8%; }
 .map-pin[data-pin="miyajima"] { --x: 16.7%; --y: 54.0%; }
 .map-pin[data-pin="hokkaido"] { --x: 36.0%; --y: 11.0%; }
 
