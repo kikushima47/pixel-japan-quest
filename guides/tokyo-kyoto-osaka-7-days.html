@@ -87,6 +87,7 @@
       <li><strong>Restaurants with a reputation</strong> — many take reservations a month ahead and some require one.</li>
       <li><strong>Your data plan</strong> — an eSIM set up before departure is one less thing to solve on arrival.</li>
     </ul>
+    <p class="small"><span class="pr-tag">PR</span> eSIM options for your data plan: <a href="https://www.klook.com/en-US/activity/109393-japan-esim-high-speed-internet-qr-code-voucher/?aid=147013" target="_blank" rel="sponsored noopener noreferrer">Japan eSIM plans on Klook</a> · <a class="pr-link--moshimo" href="https://af.moshimo.com/af/c/click?a_id=5967061&amp;p_id=6520&amp;pc_id=18470&amp;pl_id=83379" target="_blank" rel="sponsored nofollow noopener noreferrer" referrerpolicy="no-referrer-when-downgrade" data-pr-provider="moshimo" data-pr-service="japanconnect-esim" data-pr-slot="guide-7days">JapanConnect eSIM</a> <span class="pr-locale">JP/EN site</span><img class="pr-imp" src="https://i.moshimo.com/af/i/impression?a_id=5967061&amp;p_id=6520&amp;pc_id=18470&amp;pl_id=83379" width="1" height="1" alt=""> · <a class="pr-link--moshimo" href="https://af.moshimo.com/af/c/click?a_id=5967059&amp;p_id=6375&amp;pc_id=18009&amp;pl_id=81888" target="_blank" rel="sponsored nofollow noopener noreferrer" referrerpolicy="no-referrer-when-downgrade" data-pr-provider="moshimo" data-pr-service="japanglobal-esim" data-pr-slot="guide-7days">JAPAN&amp;GLOBAL eSIM</a> <span class="pr-locale">JP/EN site</span><img class="pr-imp" src="https://i.moshimo.com/af/i/impression?a_id=5967059&amp;p_id=6375&amp;pc_id=18009&amp;pl_id=81888" width="1" height="1" alt="">. The two Moshimo Affiliate options have an English site (the landing page may open in Japanese — switch language on the site). Affiliate links — you pay the same price as booking direct.</p>
     <p class="small"><span class="pr-tag">PR</span> Two booking links for the above, if you want them in one place: <a href="https://www.getyourguide.com/kyoto-l96826/kyoto-early-morning-tour-with-english-speaking-guide-t543724/?partner_id=NBWKUCR&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener noreferrer">Kyoto early-morning tour (Fushimi Inari, Arashiyama &amp; Kinkakuji, 6h)</a> · <a href="https://www.klook.com/en-US/activity/74574-klook-pass-greater-tokyo/?aid=147013" target="_blank" rel="sponsored noopener noreferrer">Klook Pass Greater Tokyo</a>. These are affiliate links — you pay the same price as booking direct.</p>
 
     <h2>6. Timing and money notes</h2>
@@ -118,5 +119,32 @@
   </div>
 </footer>
 
+<!-- PR link click tracking (GA4: pr_link_click) -->
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var link = e.target && e.target.closest ? e.target.closest('a.spot__link--pr, a.pr-link--moshimo') : null;
+    if (!link || typeof window.gtag !== 'function') return;
+    var card = link.closest('.spot');
+    var noEl = card ? card.querySelector('.spot__no') : null;
+    var nameEl = card ? card.querySelector('.spot__name') : null;
+    var spot = ((noEl ? noEl.textContent : '') + ' ' + (nameEl ? nameEl.textContent : '')).replace(/\s+/g, ' ').trim().slice(0, 100);
+    if (!spot && link.getAttribute('data-pr-slot')) {
+      spot = ((link.getAttribute('data-pr-slot') || '') + ' ' + (link.getAttribute('data-pr-service') || '')).replace(/\s+/g, ' ').trim().slice(0, 100);
+    }
+    var url = link.getAttribute('href') || '';
+    var host = '';
+    try { host = new URL(url, location.href).hostname.toLowerCase(); } catch (err) {}
+    var provider = host.indexOf('klook.com') !== -1 ? 'klook'
+      : host.indexOf('getyourguide.com') !== -1 ? 'getyourguide'
+      : host.indexOf('moshimo.com') !== -1 ? 'moshimo' : 'other';
+    window.gtag('event', 'pr_link_click', {
+      spot: spot,
+      provider: provider,
+      link_url: url
+    });
+  }, true);
+})();
+</script>
 </body>
 </html>

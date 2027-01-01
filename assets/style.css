@@ -902,6 +902,105 @@ a:hover {
   color: var(--ink-soft);
 }
 
+/* ---------- eSIM alternatives (Moshimo Affiliate) ---------- */
+
+.pr-locale {
+  display: inline-block;
+  font-family: var(--pixel-sm);
+  font-size: 9.5px;
+  letter-spacing: 0.03em;
+  line-height: 1.4;
+  color: #3d5a86;
+  background: #e8f3ff;
+  border: 1px solid #bfe3ff;
+  border-radius: 3px;
+  padding: 1px 4px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.pr-imp {
+  position: absolute;
+  display: inline-block;
+  width: 1px !important;
+  height: 1px !important;
+  max-width: 1px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  pointer-events: none;
+}
+
+.gear__alt {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 2px dashed #d5e3f5;
+}
+
+.gear__alt-title {
+  display: block;
+  font-family: var(--pixel-sm);
+  font-size: 11px;
+  line-height: 1.5;
+  color: #5d6f90;
+  margin-bottom: 2px;
+}
+
+.gear__alt .gear__cta {
+  margin-top: 6px;
+  padding-top: 0;
+  border-top: 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.gear__alt-note {
+  display: block;
+  margin-top: 6px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #6a7a99;
+}
+
+.shop__esim {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 2px dashed #d5e3f5;
+}
+
+.shop__esim h4 {
+  font-family: var(--pixel-sm);
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  color: var(--torii);
+  margin: 0 0 8px;
+}
+
+.shop__esim h4 small {
+  font-family: var(--body);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--ink-soft);
+}
+
+.shop__list.shop__esim-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 14px;
+}
+
+.shop__esim-list li {
+  margin-bottom: 0;
+}
+
+.shop__esim-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
 /* ---------- guides ---------- */
 
 .guide-grid {
@@ -1215,6 +1314,7 @@ a:hover {
   .gear-grid,
   .guide-grid,
   .shop__cols,
+  .shop__list.shop__esim-list,
   .footer__grid {
     grid-template-columns: 1fr;
   }
