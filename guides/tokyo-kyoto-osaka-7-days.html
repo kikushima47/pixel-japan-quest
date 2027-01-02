@@ -89,6 +89,7 @@
     </ul>
     <p class="small"><span class="pr-tag">PR</span> eSIM options for your data plan: <a href="https://www.klook.com/en-US/activity/109393-japan-esim-high-speed-internet-qr-code-voucher/?aid=147013" target="_blank" rel="sponsored noopener noreferrer">Japan eSIM plans on Klook</a> · <a class="pr-link--moshimo" href="https://af.moshimo.com/af/c/click?a_id=5967061&amp;p_id=6520&amp;pc_id=18470&amp;pl_id=83379" target="_blank" rel="sponsored nofollow noopener noreferrer" referrerpolicy="no-referrer-when-downgrade" data-pr-provider="moshimo" data-pr-service="japanconnect-esim" data-pr-slot="guide-7days">JapanConnect eSIM</a> <span class="pr-locale">JP/EN site</span><img class="pr-imp" src="https://i.moshimo.com/af/i/impression?a_id=5967061&amp;p_id=6520&amp;pc_id=18470&amp;pl_id=83379" width="1" height="1" alt=""> · <a class="pr-link--moshimo" href="https://af.moshimo.com/af/c/click?a_id=5967059&amp;p_id=6375&amp;pc_id=18009&amp;pl_id=81888" target="_blank" rel="sponsored nofollow noopener noreferrer" referrerpolicy="no-referrer-when-downgrade" data-pr-provider="moshimo" data-pr-service="japanglobal-esim" data-pr-slot="guide-7days">JAPAN&amp;GLOBAL eSIM</a> <span class="pr-locale">JP/EN site</span><img class="pr-imp" src="https://i.moshimo.com/af/i/impression?a_id=5967059&amp;p_id=6375&amp;pc_id=18009&amp;pl_id=81888" width="1" height="1" alt="">. The two Moshimo Affiliate options have an English site (the landing page may open in Japanese — switch language on the site). Affiliate links — you pay the same price as booking direct.</p>
     <p class="small"><span class="pr-tag">PR</span> Two booking links for the above, if you want them in one place: <a href="https://www.getyourguide.com/kyoto-l96826/kyoto-early-morning-tour-with-english-speaking-guide-t543724/?partner_id=NBWKUCR&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener noreferrer">Kyoto early-morning tour (Fushimi Inari, Arashiyama &amp; Kinkakuji, 6h)</a> · <a href="https://www.klook.com/en-US/activity/74574-klook-pass-greater-tokyo/?aid=147013" target="_blank" rel="sponsored noopener noreferrer">Klook Pass Greater Tokyo</a>. These are affiliate links — you pay the same price as booking direct.</p>
+    <p class="small"><span class="pr-tag">PR</span> Guided tours on Viator for this route: <a class="pr-link--viator" href="https://www.viator.com/Tokyo/d334-ttd?pid=P00336513&amp;mcid=42383&amp;medium=link&amp;campaign=quest-map-guide-7days" target="_blank" rel="sponsored nofollow noopener noreferrer" data-pr-provider="viator" data-pr-service="tokyo-tours" data-pr-slot="guide-7days">Tokyo tours</a> · <a class="pr-link--viator" href="https://www.viator.com/Kyoto/d332-ttd?pid=P00336513&amp;mcid=42383&amp;medium=link&amp;campaign=quest-map-guide-7days" target="_blank" rel="sponsored nofollow noopener noreferrer" data-pr-provider="viator" data-pr-service="kyoto-tours" data-pr-slot="guide-7days">Kyoto tours</a> · <a class="pr-link--viator" href="https://www.viator.com/Osaka/d333-ttd?pid=P00336513&amp;mcid=42383&amp;medium=link&amp;campaign=quest-map-guide-7days" target="_blank" rel="sponsored nofollow noopener noreferrer" data-pr-provider="viator" data-pr-service="osaka-tours" data-pr-slot="guide-7days">Osaka tours</a>. Viator is a global tours &amp; activities platform — affiliate links, you pay the same price as booking direct.</p>
 
     <h2>6. Timing and money notes</h2>
     <ul>
@@ -123,7 +124,7 @@
 <script>
 (function () {
   document.addEventListener('click', function (e) {
-    var link = e.target && e.target.closest ? e.target.closest('a.spot__link--pr, a.pr-link--moshimo') : null;
+    var link = e.target && e.target.closest ? e.target.closest('a.spot__link--pr, a.pr-link--moshimo, a.pr-link--viator') : null;
     if (!link || typeof window.gtag !== 'function') return;
     var card = link.closest('.spot');
     var noEl = card ? card.querySelector('.spot__no') : null;
@@ -137,7 +138,8 @@
     try { host = new URL(url, location.href).hostname.toLowerCase(); } catch (err) {}
     var provider = host.indexOf('klook.com') !== -1 ? 'klook'
       : host.indexOf('getyourguide.com') !== -1 ? 'getyourguide'
-      : host.indexOf('moshimo.com') !== -1 ? 'moshimo' : 'other';
+      : host.indexOf('moshimo.com') !== -1 ? 'moshimo'
+      : host.indexOf('viator.com') !== -1 ? 'viator' : 'other';
     window.gtag('event', 'pr_link_click', {
       spot: spot,
       provider: provider,
