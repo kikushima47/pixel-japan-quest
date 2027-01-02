@@ -1622,6 +1622,7 @@ a:hover {
 .map-pin[data-pin="hakone"]   { --x: 57.5%; --y: 68.8%; }
 .map-pin[data-pin="miyajima"] { --x: 16.7%; --y: 54.0%; }
 .map-pin[data-pin="hokkaido"] { --x: 36.0%; --y: 11.0%; }
+.map-pin[data-pin="kyushu"]   { --x: 19.7%; --y: 89.0%; }
 
 .jp-map__bubble {
   position: absolute;
@@ -1713,6 +1714,7 @@ a:hover {
   .map-pin[data-pin="chubu"]    { left: auto; right: 2%; --y: 2.2%; }
   .map-pin[data-pin="tokyo"]    { left: auto; right: 2%; --y: 18.3%; }
   .map-pin[data-pin="hokkaido"] { left: auto; right: 2%; --y: 34%; }
+  .map-pin[data-pin="kyushu"]   { left: auto; right: 2%; --y: 51%; }
   .map-pin[data-pin="hakone"]   { left: auto; right: 2%; --y: 69%; }
   .map-pin[data-pin="kansai"]   { --x: 30.9%; --y: 84%; }
   .map-pin[data-pin="miyajima"] { --x: 0.6%; --y: 55%; }
@@ -1875,6 +1877,7 @@ a:hover {
   .map-pin[data-pin="chubu"]    { left: auto; right: 2%; --y: 2%; }
   .map-pin[data-pin="tokyo"]    { left: auto; right: 2%; --y: 18%; }
   .map-pin[data-pin="hokkaido"] { left: auto; right: 2%; --y: 34%; }
+  .map-pin[data-pin="kyushu"]   { left: auto; right: 2%; --y: 51%; }
   .map-pin[data-pin="hakone"]   { left: auto; right: 2%; --y: 68%; }
   .map-pin[data-pin="kansai"]   { --x: 30%; --y: 83.5%; }
   .map-pin[data-pin="miyajima"] { --x: 0.6%; --y: 52%; }
